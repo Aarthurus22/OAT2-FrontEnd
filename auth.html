@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Entrar / Cadastre-se — LAB PC Builder</title>
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+    <div class="auth-wrapper">
+        <div class="auth-card">
+            <div class="auth-header">
+                <h1>LAB PC BUILDER</h1>
+                <p class="subtitle">Entre ou cadastre-se para continuar</p>
+            </div>
+
+            <div class="tab-buttons">
+                <button id="tab-login" class="active">Entrar</button>
+                <button id="tab-register">Cadastrar</button>
+            </div>
+
+            <div id="login-form" class="form-panel">
+                <label for="login-email">E‑mail</label>
+                <input id="login-email" type="email" placeholder="seu@exemplo.com">
+
+                <label for="login-pass">Senha</label>
+                <input id="login-pass" type="password" placeholder="Senha">
+
+                <button id="btn-login" class="primary">Entrar</button>
+                <div id="login-msg" class="msg"></div>
+            </div>
+
+            <div id="register-form" class="form-panel hidden">
+                <label for="reg-name">Nome</label>
+                <input id="reg-name" type="text" placeholder="Seu nome">
+
+                <label for="reg-email">E‑mail</label>
+                <input id="reg-email" type="email" placeholder="seu@exemplo.com">
+
+                <label for="reg-pass">Senha</label>
+                <input id="reg-pass" type="password" placeholder="Senha (mín. 6 caracteres)">
+
+                <button id="btn-register" class="primary">Cadastrar</button>
+                <div id="reg-msg" class="msg"></div>
+            </div>
+
+            <div class="auth-footer">
+                <small>Esta é uma demo local — os dados são armazenados no seu navegador.</small>
+            </div>
+        </div>
+    </div>
+
+    <script defer src="auth.js"></script>
+</body>
+</html>
